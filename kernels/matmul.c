@@ -48,6 +48,8 @@ static void mm_at(const float *restrict a, const float *restrict b, float *restr
     #endif
 }
 
+// -U-19
+
 /* out(M,K) = a(M,N) @ b(K,N).T : (dout * w.T) */
 static void mm_bt(const float *restrict a, const float *restrict b, float *restrict out,
                         int M, int K, int N) {

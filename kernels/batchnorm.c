@@ -113,6 +113,8 @@ static void bn_forward(BN *bn, const float *X, float *out, int N) {
     }
 }
 
+// ---M-M-K
+
 /* 
  * Batch Normalization Backward Pass (Closed Form formulation)
  * Zero runtime allocation. Evaluates gradients efficiently.

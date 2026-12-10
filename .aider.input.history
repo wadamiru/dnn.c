@@ -1,0 +1,15 @@
+
+# 2026-08-23 20:54:13.180298
++make sure train
+
+# 2026-08-23 20:56:22.219997
++/run gcc -O2 -Wall -Wextra -o papers/rumelhart_1986/train papers/rumelhart_1986/train.c -lm
+
+# 2026-08-23 20:56:22.220444
++/run gcc -O2 -Wall -Wextra -o papers/rumelhart_1986/train papers/rumelhart_1986/train.c -lm
+
+# 2026-08-23 20:56:24.332403
++/run ./papers/rumelhart_1986/train
+
+# 2026-08-23 20:56:24.332538
++/run ./papers/rumelhart_1986/train
